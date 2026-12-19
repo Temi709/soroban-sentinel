@@ -26,6 +26,11 @@ pub use snapshot::{
     SNAPSHOT_FORMAT_VERSION,
 };
 pub use soroban_rpc::{
+    GetTransactionsRequest,
+TransactionPagination,
+TransactionRecord,
+TransactionPage,
+MAX_TRANSACTION_PAGE_LIMIT,
     default_user_agent, validate_rpc_url, LedgerBatchOutcome, RetryPolicy, RpcClientConfig,
     RpcRequestTelemetry, RpcTelemetryHook, SorobanRpcClient, DEFAULT_BASE_RETRY_DELAY_MS,
     DEFAULT_MAX_RETRIES, INVALID_PARAMS_ERROR_CODE, MAX_BATCH_REQUESTS, MAX_BISECTION_PROBES,
