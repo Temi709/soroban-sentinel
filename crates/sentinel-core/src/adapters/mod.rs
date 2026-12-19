@@ -37,7 +37,13 @@ MAX_TRANSACTION_PAGE_LIMIT,
     MAX_KEYS_PER_REQUEST, MAX_RPC_RESPONSE_BYTES,
 };
 pub use stellar_account::fetch_account_signer_config;
-pub use wasm_sections::{analyze_wasm, MAX_WASM_ANALYSIS_BYTES};
+pub use wasm_sections::{
+    analyze_wasm,
+    decode_wasm_metadata,
+    WasmMetadata,
+    WasmMetadataEntry,
+    MAX_WASM_ANALYSIS_BYTES,
+};
 pub use webhook::WebhookAlertNotifier;
 pub use xdr_keys::{
     derive_contract_code_key, derive_contract_data_entry_size_config_key,
